@@ -22,7 +22,7 @@
     "@fastify/formbody": "9.0.2",
     "@fastify/helmet": "13.2.0",
     "@fastify/otel": "1.0.1",
-    "@fastify/static": "10.1.12",
+    "@fastify/static": "11.0.0",
     "@fastify/swagger": "9.9.5",
     "@huggingface/transformers": "4.3.2",
     "@modelcontextprotocol/client": "2.4.0",
